@@ -2,10 +2,10 @@ using MediatR;
 using OrderManagement.Application.Abstractions;
 
 namespace OrderManagement.Application.Orders.Queries.GetOrdersByCustomerId;
-public class GetOrderByCustomerIdQueryHandler : IRequestHandler<GetOrdersByCustomerIdQuery, IReadOnlyList<OrderDto>?>
+public class GetOrdersByCustomerIdQueryHandler : IRequestHandler<GetOrdersByCustomerIdQuery, IReadOnlyList<OrderDto>?>
 {
     private readonly IUnitOfWork _unitOfWork;
-    public GetOrderByCustomerIdQueryHandler(IUnitOfWork unitOfWork)
+    public GetOrdersByCustomerIdQueryHandler(IUnitOfWork unitOfWork)
     {
         _unitOfWork=unitOfWork;
     }
