@@ -14,6 +14,7 @@ You need the .NET 10 SDK installed.
 git clone https://github.com/Bhanusri-Pasupuleti/OrderManagement.git
 cd OrderManagement
 dotnet tool restore
+dotnet build
 cd src/OrderManagement.Api
 dotnet ef database update --project ../OrderManagement.Infrastructure
 dotnet run
