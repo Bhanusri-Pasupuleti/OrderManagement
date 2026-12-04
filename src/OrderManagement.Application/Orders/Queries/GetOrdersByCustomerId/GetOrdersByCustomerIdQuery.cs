@@ -1,4 +1,4 @@
 using MediatR;
 namespace OrderManagement.Application.Orders.Queries.GetOrderByCustomerId;
 
-public record GetOrderByCustomerIdQuery(Guid CustomerId): IRequest<IReadOnlyList<OrderDto>?>;
+public record GetOrdersByCustomerIdQuery(Guid CustomerId): IRequest<IReadOnlyList<OrderDto>?>;
